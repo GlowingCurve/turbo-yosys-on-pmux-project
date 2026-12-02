@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="272" viewBox="0 0 800 272" version="1.1">
+  <text x="153.5" y="22.58" fill="#000000" font-family="Noto Serif CJK SC" font-size="19" font-weight="bold">优化前</text>
+  <text x="589.5" y="22.58" fill="#000000" font-family="Noto Serif CJK SC" font-size="19" font-weight="bold">优化后</text>
+  <polyline points="224,44 282,58 282,142 224,156 224,44" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="238.498047" y="104.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">$pmux</text>
+  <text x="132" y="62.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">{d3,d1}</text>
+  <polyline points="192.6,58 224,58" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="204.8,62.5 211.8,53.5" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="205.000195" y="50.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">2</text>
+  <text x="132" y="90.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">{d2,d0}</text>
+  <polyline points="192.6,86 224,86" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="204.8,90.5 211.8,81.5" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="205.000195" y="78.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">2</text>
+  <text x="132" y="118.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">{d1,d1}</text>
+  <polyline points="192.6,114 224,114" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="204.8,118.5 211.8,109.5" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="205.000195" y="106.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">2</text>
+  <text x="159" y="132.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">{d0,d0}</text>
+  <polyline points="192,142 224,142" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="215.5,146.5 222.5,137.5" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="215.700195" y="134.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">2</text>
+  <text x="14" y="108.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">sel[1:0]</text>
+  <polyline points="14,130 58,130" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="58,130 58,235" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <ellipse cx="135" cy="146" rx="18" ry="18" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,143 142,143" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,149 142,149" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="58,139 118.4,139" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <ellipse cx="58" cy="139" rx="2.5" ry="2.5" fill="#000000" stroke="none" stroke-width="0" />
+  <text x="70" y="157.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2'b11</text>
+  <polyline points="115,153 118.4,153" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="153,146 176,146 176,166 238,166 238,152.62069" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <ellipse cx="135" cy="194" rx="18" ry="18" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,191 142,191" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,197 142,197" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="58,187 118.4,187" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <ellipse cx="58" cy="187" rx="2.5" ry="2.5" fill="#000000" stroke="none" stroke-width="0" />
+  <text x="70" y="205.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2'b10</text>
+  <polyline points="115,201 118.4,201" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="153,194 253,194 253,149" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <ellipse cx="135" cy="242" rx="18" ry="18" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,239 142,239" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="128,245 142,245" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="58,235 118.4,235" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="70" y="253.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2'b01</text>
+  <polyline points="115,249 118.4,249" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="153,242 268,242 268,145.37931" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polyline points="282,100 313,100" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <polyline points="294,104.5 301,95.5" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="294.200195" y="92.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">2</text>
+  <polyline points="313,100 313,83 350,83" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polygon points="350,83 344.4,84.974 344.4,81.026" fill="#000000" />
+  <text x="334.148438" y="75.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">y1</text>
+  <polyline points="313,100 313,117 350,117" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polygon points="350,117 344.4,118.974 344.4,115.026" fill="#000000" />
+  <text x="334.148438" y="109.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">y0</text>
+  <ellipse cx="313" cy="100" rx="2.5" ry="2.5" fill="#000000" stroke="none" stroke-width="0" />
+  <polyline points="552,48 600,62 600,92 552,106 552,48" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="569.298828" y="81.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2:1</text>
+  <text x="556" y="66.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">1</text>
+  <text x="556" y="94.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">0</text>
+  <text x="572.700195" y="93.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">S</text>
+  <polyline points="552,156 600,170 600,200 552,214 552,156" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="569.298828" y="189.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2:1</text>
+  <text x="556" y="174.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">1</text>
+  <text x="556" y="202.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">0</text>
+  <text x="572.700195" y="201.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">S</text>
+  <polyline points="674,62 722,76 722,106 674,120 674,62" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.8" />
+  <text x="691.298828" y="95.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">2:1</text>
+  <text x="678" y="80.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">1</text>
+  <text x="678" y="108.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">0</text>
+  <text x="694.700195" y="107.52" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="11" font-weight="normal">S</text>
+  <text x="502" y="67.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">d3</text>
+  <polyline points="523.6,63 552,63" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="502" y="95.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">d2</text>
+  <polyline points="523.6,91 552,91" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="502" y="175.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">d1</text>
+  <polyline points="523.6,171 552,171" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="502" y="203.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">d0</text>
+  <polyline points="523.6,199 552,199" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="450" y="112.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">sel[0]</text>
+  <polyline points="450,122 482,122" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polyline points="482,122 482,232" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polyline points="482,122 576,122 576,99" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polyline points="482,232 576,232 576,207" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <ellipse cx="482" cy="122" rx="2.5" ry="2.5" fill="#000000" stroke="none" stroke-width="0" />
+  <polyline points="600,77 674,77" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="614" y="66.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">m_high</text>
+  <polyline points="600,185 628,185" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polyline points="628,185 628,105 674,105" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="770.148438" y="176.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">y0</text>
+  <polyline points="628,185 786,185" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polygon points="786,185 780.4,186.974 780.4,183.026" fill="#000000" />
+  <text x="640" y="174.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">m_low</text>
+  <ellipse cx="628" cy="185" rx="2.5" ry="2.5" fill="#000000" stroke="none" stroke-width="0" />
+  <text x="640" y="146.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">sel[1]</text>
+  <polyline points="692.8,142 698,142 698,113" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <text x="770.148438" y="82.16" fill="#000000" font-family="JetBrains Mono, JetBrainsMono NF, Noto Serif CJK SC" font-size="13" font-weight="normal">y1</text>
+  <polyline points="722,91 786,91" stroke-linejoin="miter" fill="none" stroke="#000000" stroke-width="1.5" />
+  <polygon points="786,91 780.4,92.974 780.4,89.026" fill="#000000" />
+</svg>

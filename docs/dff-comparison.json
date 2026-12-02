@@ -1,0 +1,392 @@
+[
+  {
+    "case": "avr_case/am2901",
+    "original_dff": 68,
+    "optimized_dff": 68
+  },
+  {
+    "case": "avr_case/am2910",
+    "original_dff": 99,
+    "optimized_dff": 99
+  },
+  {
+    "case": "avr_case/b02",
+    "original_dff": 4,
+    "optimized_dff": 4
+  },
+  {
+    "case": "avr_case/b03",
+    "original_dff": 30,
+    "optimized_dff": 30
+  },
+  {
+    "case": "avr_case/b05",
+    "original_dff": 34,
+    "optimized_dff": 34
+  },
+  {
+    "case": "avr_case/b12",
+    "original_dff": 119,
+    "optimized_dff": 119
+  },
+  {
+    "case": "avr_case/bcu",
+    "original_dff": 215,
+    "optimized_dff": 215
+  },
+  {
+    "case": "avr_case/branch_predictor",
+    "original_dff": 36,
+    "optimized_dff": 36
+  },
+  {
+    "case": "avr_case/buffer_alloc",
+    "original_dff": 27,
+    "optimized_dff": 27
+  },
+  {
+    "case": "avr_case/cell",
+    "original_dff": 3,
+    "optimized_dff": 3
+  },
+  {
+    "case": "avr_case/character_transform",
+    "original_dff": 22,
+    "optimized_dff": 22
+  },
+  {
+    "case": "avr_case/controller",
+    "original_dff": 4,
+    "optimized_dff": 4
+  },
+  {
+    "case": "avr_case/crc",
+    "original_dff": 32,
+    "optimized_dff": 32
+  },
+  {
+    "case": "avr_case/daio",
+    "original_dff": 52,
+    "optimized_dff": 52
+  },
+  {
+    "case": "avr_case/fru",
+    "original_dff": 138,
+    "optimized_dff": 138
+  },
+  {
+    "case": "avr_case/heap",
+    "original_dff": 24,
+    "optimized_dff": 24
+  },
+  {
+    "case": "avr_case/huffmanDec",
+    "original_dff": 10,
+    "optimized_dff": 10
+  },
+  {
+    "case": "avr_case/huffmanEnc",
+    "original_dff": 17,
+    "optimized_dff": 17
+  },
+  {
+    "case": "avr_case/icctl",
+    "original_dff": 59,
+    "optimized_dff": 59
+  },
+  {
+    "case": "avr_case/instruction_buffer",
+    "original_dff": 6,
+    "optimized_dff": 6
+  },
+  {
+    "case": "avr_case/miim",
+    "original_dff": 59,
+    "optimized_dff": 59
+  },
+  {
+    "case": "avr_case/parse_pack_header",
+    "original_dff": 68,
+    "optimized_dff": 68
+  },
+  {
+    "case": "avr_case/parse_system_header",
+    "original_dff": 79,
+    "optimized_dff": 79
+  },
+  {
+    "case": "avr_case/pcache",
+    "original_dff": 15,
+    "optimized_dff": 15
+  },
+  {
+    "case": "avr_case/pi_state_machine",
+    "original_dff": 35,
+    "optimized_dff": 4
+  },
+  {
+    "case": "avr_case/rbFIFO",
+    "original_dff": 73,
+    "optimized_dff": 73
+  },
+  {
+    "case": "avr_case/read_packet",
+    "original_dff": 59,
+    "optimized_dff": 59
+  },
+  {
+    "case": "avr_case/rrobin",
+    "original_dff": 5,
+    "optimized_dff": 5
+  },
+  {
+    "case": "avr_case/sdlx_control",
+    "original_dff": 21,
+    "optimized_dff": 22
+  },
+  {
+    "case": "avr_case/spinner",
+    "original_dff": 65,
+    "optimized_dff": 65
+  },
+  {
+    "case": "avr_case/srFIFO",
+    "original_dff": 69,
+    "optimized_dff": 69
+  },
+  {
+    "case": "avr_case/tic_tac_toe",
+    "original_dff": 13,
+    "optimized_dff": 13
+  },
+  {
+    "case": "avr_case/unidec",
+    "original_dff": 11,
+    "optimized_dff": 11
+  },
+  {
+    "case": "avr_case/vsa16",
+    "original_dff": 172,
+    "optimized_dff": 172
+  },
+  {
+    "case": "axi_case/axi_burst_splitter_top",
+    "original_dff": 555,
+    "optimized_dff": 555
+  },
+  {
+    "case": "axi_case/axi_burst_unwrap_top",
+    "original_dff": 615,
+    "optimized_dff": 615
+  },
+  {
+    "case": "axi_case/axi_cdc_top",
+    "original_dff": 1846,
+    "optimized_dff": 1846
+  },
+  {
+    "case": "axi_case/axi_cut_top",
+    "original_dff": 592,
+    "optimized_dff": 592
+  },
+  {
+    "case": "axi_case/axi_delayer_top",
+    "original_dff": 175,
+    "optimized_dff": 175
+  },
+  {
+    "case": "axi_case/axi_dw_converter_top",
+    "original_dff": 1358,
+    "optimized_dff": 1358
+  },
+  {
+    "case": "axi_case/axi_dw_upsizer_top",
+    "original_dff": 1046,
+    "optimized_dff": 1046
+  },
+  {
+    "case": "axi_case/axi_fifo_top",
+    "original_dff": 1199,
+    "optimized_dff": 1199
+  },
+  {
+    "case": "axi_case/axi_from_mem_top",
+    "original_dff": 8,
+    "optimized_dff": 8
+  },
+  {
+    "case": "axi_case/axi_inval_filter_top",
+    "original_dff": 212,
+    "optimized_dff": 212
+  },
+  {
+    "case": "axi_case/axi_isolate_top",
+    "original_dff": 128,
+    "optimized_dff": 128
+  },
+  {
+    "case": "axi_case/axi_lfsr_top",
+    "original_dff": 483,
+    "optimized_dff": 483
+  },
+  {
+    "case": "axi_case/axi_lite_mailbox_top",
+    "original_dff": 1070,
+    "optimized_dff": 822
+  },
+  {
+    "case": "axi_case/axi_lite_regs_top",
+    "original_dff": 392,
+    "optimized_dff": 392
+  },
+  {
+    "case": "axi_case/axi_serializer_top",
+    "original_dff": 49,
+    "optimized_dff": 49
+  },
+  {
+    "case": "axi_case/axi_throttle_top",
+    "original_dff": 4,
+    "optimized_dff": 4
+  },
+  {
+    "case": "axi_case/axi_to_apb_top",
+    "original_dff": 1202,
+    "optimized_dff": 1202
+  },
+  {
+    "case": "axi_case/axi_to_mem_banked_top",
+    "original_dff": 1375,
+    "optimized_dff": 1375
+  },
+  {
+    "case": "axi_case/axi_to_mem_interleaved_top",
+    "original_dff": 1322,
+    "optimized_dff": 1322
+  },
+  {
+    "case": "axi_case/axi_xp_top",
+    "original_dff": 1286,
+    "optimized_dff": 1286
+  },
+  {
+    "case": "axi_case/axi_zero_mem_top",
+    "original_dff": 259,
+    "optimized_dff": 259
+  },
+  {
+    "case": "official_case/test1",
+    "original_dff": 222,
+    "optimized_dff": 222
+  },
+  {
+    "case": "official_case/test2",
+    "original_dff": 0,
+    "optimized_dff": 0
+  },
+  {
+    "case": "official_case/test3",
+    "original_dff": 17,
+    "optimized_dff": 12
+  },
+  {
+    "case": "official_case/test4",
+    "original_dff": 10,
+    "optimized_dff": 10
+  },
+  {
+    "case": "official_case/test5",
+    "original_dff": 12,
+    "optimized_dff": 12
+  },
+  {
+    "case": "official_case/test6",
+    "original_dff": 24,
+    "optimized_dff": 24
+  },
+  {
+    "case": "official_case/test7",
+    "original_dff": 10,
+    "optimized_dff": 10
+  },
+  {
+    "case": "official_case/test8",
+    "original_dff": 16,
+    "optimized_dff": 16
+  },
+  {
+    "case": "official_case/test9",
+    "original_dff": 12,
+    "optimized_dff": 12
+  },
+  {
+    "case": "opencores_case/ac97_top",
+    "original_dff": 2211,
+    "optimized_dff": 2211
+  },
+  {
+    "case": "opencores_case/aes",
+    "original_dff": 674,
+    "optimized_dff": 674
+  },
+  {
+    "case": "opencores_case/des",
+    "original_dff": 64,
+    "optimized_dff": 64
+  },
+  {
+    "case": "opencores_case/i2c_master_top",
+    "original_dff": 129,
+    "optimized_dff": 129
+  },
+  {
+    "case": "opencores_case/pci_bridge32",
+    "original_dff": 2018,
+    "optimized_dff": 1722
+  },
+  {
+    "case": "opencores_case/pcm_slv_top",
+    "original_dff": 87,
+    "optimized_dff": 87
+  },
+  {
+    "case": "opencores_case/sasc_top",
+    "original_dff": 118,
+    "optimized_dff": 118
+  },
+  {
+    "case": "opencores_case/simple_spi_top",
+    "original_dff": 131,
+    "optimized_dff": 131
+  },
+  {
+    "case": "opencores_case/spi_top",
+    "original_dff": 229,
+    "optimized_dff": 229
+  },
+  {
+    "case": "opencores_case/tv80s",
+    "original_dff": 361,
+    "optimized_dff": 361
+  },
+  {
+    "case": "opencores_case/usb_phy",
+    "original_dff": 108,
+    "optimized_dff": 108
+  },
+  {
+    "case": "opencores_case/usbf_top",
+    "original_dff": 1740,
+    "optimized_dff": 1740
+  },
+  {
+    "case": "opencores_case/vga_enh_top",
+    "original_dff": 773,
+    "optimized_dff": 773
+  },
+  {
+    "case": "opencores_case/wb_dma_top",
+    "original_dff": 521,
+    "optimized_dff": 521
+  }
+]

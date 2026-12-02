@@ -1,0 +1,1411 @@
+[
+  {
+    "_comment": [
+      "实验一：保留实验前 synth_intel.cc 的整个 map_luts 阶段，将其他阶段的命令顺序、参数和执行条件恢复为 v0.69 Release 流程。",
+      "map_luts 保留按电路规模选择的自定义 abc9 脚本，以及后续的 clean、opt_pmuxprep -fast、autoname、clean。",
+      "original 表示 v0.69 Release 原版，optimized 表示本实验配置。本说明适用于整个文件。"
+    ],
+    "case": "avr_case/am2901",
+    "lut4": {
+      "original": 242,
+      "optimized": 219,
+      "change_pct": -9.504132
+    },
+    "cpu_time_s": {
+      "original": 0.127794,
+      "optimized": 0.129559,
+      "change_pct": 1.381129
+    },
+    "peak_memory_mb": {
+      "original": 32.53,
+      "optimized": 26.96,
+      "change_pct": -17.122656
+    }
+  },
+  {
+    "case": "avr_case/am2910",
+    "lut4": {
+      "original": 175,
+      "optimized": 176,
+      "change_pct": 0.571429
+    },
+    "cpu_time_s": {
+      "original": 0.126555,
+      "optimized": 0.127168,
+      "change_pct": 0.484374
+    },
+    "peak_memory_mb": {
+      "original": 32.14,
+      "optimized": 26.52,
+      "change_pct": -17.485999
+    }
+  },
+  {
+    "case": "avr_case/b02",
+    "lut4": {
+      "original": 5,
+      "optimized": 5,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.048731,
+      "optimized": 0.048695,
+      "change_pct": -0.073875
+    },
+    "peak_memory_mb": {
+      "original": 28.52,
+      "optimized": 23.55,
+      "change_pct": -17.426367
+    }
+  },
+  {
+    "case": "avr_case/b03",
+    "lut4": {
+      "original": 30,
+      "optimized": 30,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.067162,
+      "optimized": 0.06698,
+      "change_pct": -0.270987
+    },
+    "peak_memory_mb": {
+      "original": 29.27,
+      "optimized": 24.42,
+      "change_pct": -16.569867
+    }
+  },
+  {
+    "case": "avr_case/b05",
+    "lut4": {
+      "original": 195,
+      "optimized": 171,
+      "change_pct": -12.307692
+    },
+    "cpu_time_s": {
+      "original": 0.37736,
+      "optimized": 0.386668,
+      "change_pct": 2.46661
+    },
+    "peak_memory_mb": {
+      "original": 50.66,
+      "optimized": 45.18,
+      "change_pct": -10.817213
+    }
+  },
+  {
+    "case": "avr_case/b12",
+    "lut4": {
+      "original": 331,
+      "optimized": 316,
+      "change_pct": -4.531722
+    },
+    "cpu_time_s": {
+      "original": 0.273938,
+      "optimized": 0.283542,
+      "change_pct": 3.505903
+    },
+    "peak_memory_mb": {
+      "original": 36.71,
+      "optimized": 32.29,
+      "change_pct": -12.040316
+    }
+  },
+  {
+    "case": "avr_case/bcu",
+    "lut4": {
+      "original": 74,
+      "optimized": 72,
+      "change_pct": -2.702703
+    },
+    "cpu_time_s": {
+      "original": 0.097969,
+      "optimized": 0.098218,
+      "change_pct": 0.254162
+    },
+    "peak_memory_mb": {
+      "original": 31.82,
+      "optimized": 26.9,
+      "change_pct": -15.461974
+    }
+  },
+  {
+    "case": "avr_case/branch_predictor",
+    "lut4": {
+      "original": 69,
+      "optimized": 70,
+      "change_pct": 1.449275
+    },
+    "cpu_time_s": {
+      "original": 0.099902,
+      "optimized": 0.101664,
+      "change_pct": 1.763728
+    },
+    "peak_memory_mb": {
+      "original": 30.23,
+      "optimized": 25.44,
+      "change_pct": -15.845187
+    }
+  },
+  {
+    "case": "avr_case/buffer_alloc",
+    "lut4": {
+      "original": 88,
+      "optimized": 91,
+      "change_pct": 3.409091
+    },
+    "cpu_time_s": {
+      "original": 0.087888,
+      "optimized": 0.088981,
+      "change_pct": 1.243628
+    },
+    "peak_memory_mb": {
+      "original": 29.99,
+      "optimized": 24.91,
+      "change_pct": -16.93898
+    }
+  },
+  {
+    "case": "avr_case/cell",
+    "lut4": {
+      "original": 13,
+      "optimized": 12,
+      "change_pct": -7.692308
+    },
+    "cpu_time_s": {
+      "original": 0.050415,
+      "optimized": 0.050586,
+      "change_pct": 0.339185
+    },
+    "peak_memory_mb": {
+      "original": 28.55,
+      "optimized": 23.59,
+      "change_pct": -17.37303
+    }
+  },
+  {
+    "case": "avr_case/character_transform",
+    "lut4": {
+      "original": 32,
+      "optimized": 30,
+      "change_pct": -6.25
+    },
+    "cpu_time_s": {
+      "original": 0.064102,
+      "optimized": 0.064428,
+      "change_pct": 0.508564
+    },
+    "peak_memory_mb": {
+      "original": 29.13,
+      "optimized": 24.25,
+      "change_pct": -16.752489
+    }
+  },
+  {
+    "case": "avr_case/controller",
+    "lut4": {
+      "original": 8,
+      "optimized": 8,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.048076,
+      "optimized": 0.048597,
+      "change_pct": 1.083701
+    },
+    "peak_memory_mb": {
+      "original": 28.9,
+      "optimized": 23.54,
+      "change_pct": -18.546713
+    }
+  },
+  {
+    "case": "avr_case/crc",
+    "lut4": {
+      "original": 92,
+      "optimized": 91,
+      "change_pct": -1.086957
+    },
+    "cpu_time_s": {
+      "original": 0.081041,
+      "optimized": 0.083604,
+      "change_pct": 3.162597
+    },
+    "peak_memory_mb": {
+      "original": 29.81,
+      "optimized": 24.75,
+      "change_pct": -16.97417
+    }
+  },
+  {
+    "case": "avr_case/daio",
+    "lut4": {
+      "original": 127,
+      "optimized": 126,
+      "change_pct": -0.787402
+    },
+    "cpu_time_s": {
+      "original": 0.125386,
+      "optimized": 0.128317,
+      "change_pct": 2.337582
+    },
+    "peak_memory_mb": {
+      "original": 30.83,
+      "optimized": 25.99,
+      "change_pct": -15.698994
+    }
+  },
+  {
+    "case": "avr_case/fru",
+    "lut4": {
+      "original": 210,
+      "optimized": 166,
+      "change_pct": -20.952381
+    },
+    "cpu_time_s": {
+      "original": 0.125529,
+      "optimized": 0.128437,
+      "change_pct": 2.316596
+    },
+    "peak_memory_mb": {
+      "original": 32.14,
+      "optimized": 26.79,
+      "change_pct": -16.645924
+    }
+  },
+  {
+    "case": "avr_case/heap",
+    "lut4": {
+      "original": 154,
+      "optimized": 145,
+      "change_pct": -5.844156
+    },
+    "cpu_time_s": {
+      "original": 0.151292,
+      "optimized": 0.153923,
+      "change_pct": 1.739021
+    },
+    "peak_memory_mb": {
+      "original": 31.46,
+      "optimized": 26.35,
+      "change_pct": -16.242848
+    }
+  },
+  {
+    "case": "avr_case/huffmanDec",
+    "lut4": {
+      "original": 90,
+      "optimized": 83,
+      "change_pct": -7.777778
+    },
+    "cpu_time_s": {
+      "original": 0.097886,
+      "optimized": 0.098382,
+      "change_pct": 0.506712
+    },
+    "peak_memory_mb": {
+      "original": 29.95,
+      "optimized": 24.41,
+      "change_pct": -18.497496
+    }
+  },
+  {
+    "case": "avr_case/huffmanEnc",
+    "lut4": {
+      "original": 81,
+      "optimized": 58,
+      "change_pct": -28.395062
+    },
+    "cpu_time_s": {
+      "original": 0.101422,
+      "optimized": 0.103063,
+      "change_pct": 1.617992
+    },
+    "peak_memory_mb": {
+      "original": 30.25,
+      "optimized": 24.82,
+      "change_pct": -17.950413
+    }
+  },
+  {
+    "case": "avr_case/icctl",
+    "lut4": {
+      "original": 503,
+      "optimized": 413,
+      "change_pct": -17.892644
+    },
+    "cpu_time_s": {
+      "original": 0.286494,
+      "optimized": 0.286047,
+      "change_pct": -0.156024
+    },
+    "peak_memory_mb": {
+      "original": 37.62,
+      "optimized": 30.01,
+      "change_pct": -20.228602
+    }
+  },
+  {
+    "case": "avr_case/instruction_buffer",
+    "lut4": {
+      "original": 40,
+      "optimized": 33,
+      "change_pct": -17.5
+    },
+    "cpu_time_s": {
+      "original": 0.057758,
+      "optimized": 0.058142,
+      "change_pct": 0.664843
+    },
+    "peak_memory_mb": {
+      "original": 29.41,
+      "optimized": 24.09,
+      "change_pct": -18.089085
+    }
+  },
+  {
+    "case": "avr_case/miim",
+    "lut4": {
+      "original": 131,
+      "optimized": 125,
+      "change_pct": -4.580153
+    },
+    "cpu_time_s": {
+      "original": 0.136676,
+      "optimized": 0.140106,
+      "change_pct": 2.509585
+    },
+    "peak_memory_mb": {
+      "original": 31.58,
+      "optimized": 26.47,
+      "change_pct": -16.181127
+    }
+  },
+  {
+    "case": "avr_case/parse_pack_header",
+    "lut4": {
+      "original": 12,
+      "optimized": 12,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.064306,
+      "optimized": 0.06437,
+      "change_pct": 0.099524
+    },
+    "peak_memory_mb": {
+      "original": 29.78,
+      "optimized": 24.69,
+      "change_pct": -17.092008
+    }
+  },
+  {
+    "case": "avr_case/parse_system_header",
+    "lut4": {
+      "original": 26,
+      "optimized": 25,
+      "change_pct": -3.846154
+    },
+    "cpu_time_s": {
+      "original": 0.085437,
+      "optimized": 0.085536,
+      "change_pct": 0.115875
+    },
+    "peak_memory_mb": {
+      "original": 30.27,
+      "optimized": 25.21,
+      "change_pct": -16.716221
+    }
+  },
+  {
+    "case": "avr_case/pcache",
+    "lut4": {
+      "original": 55,
+      "optimized": 49,
+      "change_pct": -10.909091
+    },
+    "cpu_time_s": {
+      "original": 0.090427,
+      "optimized": 0.090703,
+      "change_pct": 0.305219
+    },
+    "peak_memory_mb": {
+      "original": 30.45,
+      "optimized": 25.0,
+      "change_pct": -17.898194
+    }
+  },
+  {
+    "case": "avr_case/pi_state_machine",
+    "lut4": {
+      "original": 76,
+      "optimized": 74,
+      "change_pct": -2.631579
+    },
+    "cpu_time_s": {
+      "original": 0.090417,
+      "optimized": 0.091267,
+      "change_pct": 0.940089
+    },
+    "peak_memory_mb": {
+      "original": 30.5,
+      "optimized": 25.45,
+      "change_pct": -16.557377
+    }
+  },
+  {
+    "case": "avr_case/rbFIFO",
+    "lut4": {
+      "original": 104,
+      "optimized": 96,
+      "change_pct": -7.692308
+    },
+    "cpu_time_s": {
+      "original": 0.079092,
+      "optimized": 0.080572,
+      "change_pct": 1.871239
+    },
+    "peak_memory_mb": {
+      "original": 30.23,
+      "optimized": 24.61,
+      "change_pct": -18.590804
+    }
+  },
+  {
+    "case": "avr_case/read_packet",
+    "lut4": {
+      "original": 164,
+      "optimized": 158,
+      "change_pct": -3.658537
+    },
+    "cpu_time_s": {
+      "original": 0.171939,
+      "optimized": 0.176765,
+      "change_pct": 2.806809
+    },
+    "peak_memory_mb": {
+      "original": 33.12,
+      "optimized": 27.95,
+      "change_pct": -15.609903
+    }
+  },
+  {
+    "case": "avr_case/rrobin",
+    "lut4": {
+      "original": 6,
+      "optimized": 6,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.045644,
+      "optimized": 0.045903,
+      "change_pct": 0.567435
+    },
+    "peak_memory_mb": {
+      "original": 28.55,
+      "optimized": 23.39,
+      "change_pct": -18.073555
+    }
+  },
+  {
+    "case": "avr_case/sdlx_control",
+    "lut4": {
+      "original": 52,
+      "optimized": 49,
+      "change_pct": -5.769231
+    },
+    "cpu_time_s": {
+      "original": 0.111659,
+      "optimized": 0.112761,
+      "change_pct": 0.986933
+    },
+    "peak_memory_mb": {
+      "original": 31.1,
+      "optimized": 25.76,
+      "change_pct": -17.170418
+    }
+  },
+  {
+    "case": "avr_case/spinner",
+    "lut4": {
+      "original": 192,
+      "optimized": 192,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.071712,
+      "optimized": 0.076213,
+      "change_pct": 6.276495
+    },
+    "peak_memory_mb": {
+      "original": 30.04,
+      "optimized": 24.33,
+      "change_pct": -19.007989
+    }
+  },
+  {
+    "case": "avr_case/srFIFO",
+    "lut4": {
+      "original": 71,
+      "optimized": 71,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.078312,
+      "optimized": 0.080819,
+      "change_pct": 3.201297
+    },
+    "peak_memory_mb": {
+      "original": 29.97,
+      "optimized": 24.75,
+      "change_pct": -17.417417
+    }
+  },
+  {
+    "case": "avr_case/tic_tac_toe",
+    "lut4": {
+      "original": 35,
+      "optimized": 37,
+      "change_pct": 5.714286
+    },
+    "cpu_time_s": {
+      "original": 0.073053,
+      "optimized": 0.074032,
+      "change_pct": 1.340123
+    },
+    "peak_memory_mb": {
+      "original": 29.18,
+      "optimized": 24.0,
+      "change_pct": -17.751885
+    }
+  },
+  {
+    "case": "avr_case/unidec",
+    "lut4": {
+      "original": 87,
+      "optimized": 79,
+      "change_pct": -9.195402
+    },
+    "cpu_time_s": {
+      "original": 0.096277,
+      "optimized": 0.098341,
+      "change_pct": 2.143814
+    },
+    "peak_memory_mb": {
+      "original": 30.89,
+      "optimized": 25.3,
+      "change_pct": -18.096471
+    }
+  },
+  {
+    "case": "avr_case/vsa16",
+    "lut4": {
+      "original": 503,
+      "optimized": 467,
+      "change_pct": -7.157058
+    },
+    "cpu_time_s": {
+      "original": 0.261974,
+      "optimized": 0.269726,
+      "change_pct": 2.959072
+    },
+    "peak_memory_mb": {
+      "original": 38.98,
+      "optimized": 33.65,
+      "change_pct": -13.673679
+    }
+  },
+  {
+    "case": "axi_case/axi_burst_splitter_top",
+    "lut4": {
+      "original": 2281,
+      "optimized": 2007,
+      "change_pct": -12.012275
+    },
+    "cpu_time_s": {
+      "original": 2.235337,
+      "optimized": 2.342537,
+      "change_pct": 4.795697
+    },
+    "peak_memory_mb": {
+      "original": 91.37,
+      "optimized": 87.3,
+      "change_pct": -4.454416
+    }
+  },
+  {
+    "case": "axi_case/axi_burst_unwrap_top",
+    "lut4": {
+      "original": 2339,
+      "optimized": 2189,
+      "change_pct": -6.412997
+    },
+    "cpu_time_s": {
+      "original": 2.366864,
+      "optimized": 2.503699,
+      "change_pct": 5.781279
+    },
+    "peak_memory_mb": {
+      "original": 94.82,
+      "optimized": 89.78,
+      "change_pct": -5.315334
+    }
+  },
+  {
+    "case": "axi_case/axi_cdc_top",
+    "lut4": {
+      "original": 2434,
+      "optimized": 2137,
+      "change_pct": -12.202136
+    },
+    "cpu_time_s": {
+      "original": 1.011078,
+      "optimized": 1.057166,
+      "change_pct": 4.558303
+    },
+    "peak_memory_mb": {
+      "original": 84.2,
+      "optimized": 79.35,
+      "change_pct": -5.760095
+    }
+  },
+  {
+    "case": "axi_case/axi_cut_top",
+    "lut4": {
+      "original": 321,
+      "optimized": 321,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.159384,
+      "optimized": 0.162764,
+      "change_pct": 2.120665
+    },
+    "peak_memory_mb": {
+      "original": 39.71,
+      "optimized": 35.45,
+      "change_pct": -10.727776
+    }
+  },
+  {
+    "case": "axi_case/axi_delayer_top",
+    "lut4": {
+      "original": 363,
+      "optimized": 321,
+      "change_pct": -11.570248
+    },
+    "cpu_time_s": {
+      "original": 0.239739,
+      "optimized": 0.250063,
+      "change_pct": 4.30635
+    },
+    "peak_memory_mb": {
+      "original": 37.53,
+      "optimized": 32.62,
+      "change_pct": -13.082867
+    }
+  },
+  {
+    "case": "axi_case/axi_dw_converter_top",
+    "lut4": {
+      "original": 5089,
+      "optimized": 4632,
+      "change_pct": -8.980153
+    },
+    "cpu_time_s": {
+      "original": 7.123674,
+      "optimized": 7.323519,
+      "change_pct": 2.805364
+    },
+    "peak_memory_mb": {
+      "original": 289.95,
+      "optimized": 290.59,
+      "change_pct": 0.220728
+    }
+  },
+  {
+    "case": "axi_case/axi_dw_upsizer_top",
+    "lut4": {
+      "original": 5030,
+      "optimized": 4485,
+      "change_pct": -10.83499
+    },
+    "cpu_time_s": {
+      "original": 8.417745,
+      "optimized": 9.020948,
+      "change_pct": 7.16585
+    },
+    "peak_memory_mb": {
+      "original": 333.89,
+      "optimized": 308.56,
+      "change_pct": -7.586331
+    }
+  },
+  {
+    "case": "axi_case/axi_fifo_top",
+    "lut4": {
+      "original": 2109,
+      "optimized": 1806,
+      "change_pct": -14.366999
+    },
+    "cpu_time_s": {
+      "original": 0.718372,
+      "optimized": 0.771847,
+      "change_pct": 7.443915
+    },
+    "peak_memory_mb": {
+      "original": 68.02,
+      "optimized": 65.73,
+      "change_pct": -3.366657
+    }
+  },
+  {
+    "case": "axi_case/axi_from_mem_top",
+    "lut4": {
+      "original": 24,
+      "optimized": 24,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.090085,
+      "optimized": 0.090913,
+      "change_pct": 0.919132
+    },
+    "peak_memory_mb": {
+      "original": 30.34,
+      "optimized": 25.31,
+      "change_pct": -16.578774
+    }
+  },
+  {
+    "case": "axi_case/axi_inval_filter_top",
+    "lut4": {
+      "original": 594,
+      "optimized": 546,
+      "change_pct": -8.080808
+    },
+    "cpu_time_s": {
+      "original": 0.352539,
+      "optimized": 0.369042,
+      "change_pct": 4.681184
+    },
+    "peak_memory_mb": {
+      "original": 40.16,
+      "optimized": 35.34,
+      "change_pct": -12.001992
+    }
+  },
+  {
+    "case": "axi_case/axi_isolate_top",
+    "lut4": {
+      "original": 633,
+      "optimized": 615,
+      "change_pct": -2.843602
+    },
+    "cpu_time_s": {
+      "original": 0.488443,
+      "optimized": 0.501816,
+      "change_pct": 2.737883
+    },
+    "peak_memory_mb": {
+      "original": 46.14,
+      "optimized": 40.56,
+      "change_pct": -12.093628
+    }
+  },
+  {
+    "case": "axi_case/axi_lfsr_top",
+    "lut4": {
+      "original": 1218,
+      "optimized": 1167,
+      "change_pct": -4.187192
+    },
+    "cpu_time_s": {
+      "original": 1.559783,
+      "optimized": 1.581891,
+      "change_pct": 1.417377
+    },
+    "peak_memory_mb": {
+      "original": 87.27,
+      "optimized": 82.46,
+      "change_pct": -5.511631
+    }
+  },
+  {
+    "case": "axi_case/axi_lite_mailbox_top",
+    "lut4": {
+      "original": 4899,
+      "optimized": 4121,
+      "change_pct": -15.880792
+    },
+    "cpu_time_s": {
+      "original": 10.51636,
+      "optimized": 11.348867,
+      "change_pct": 7.916304
+    },
+    "peak_memory_mb": {
+      "original": 117.92,
+      "optimized": 116.37,
+      "change_pct": -1.31445
+    }
+  },
+  {
+    "case": "axi_case/axi_lite_regs_top",
+    "lut4": {
+      "original": 900,
+      "optimized": 888,
+      "change_pct": -1.333333
+    },
+    "cpu_time_s": {
+      "original": 1.238081,
+      "optimized": 1.254388,
+      "change_pct": 1.317119
+    },
+    "peak_memory_mb": {
+      "original": 69.93,
+      "optimized": 63.69,
+      "change_pct": -8.923209
+    }
+  },
+  {
+    "case": "axi_case/axi_serializer_top",
+    "lut4": {
+      "original": 114,
+      "optimized": 109,
+      "change_pct": -4.385965
+    },
+    "cpu_time_s": {
+      "original": 0.136794,
+      "optimized": 0.139376,
+      "change_pct": 1.88751
+    },
+    "peak_memory_mb": {
+      "original": 32.77,
+      "optimized": 28.03,
+      "change_pct": -14.464449
+    }
+  },
+  {
+    "case": "axi_case/axi_throttle_top",
+    "lut4": {
+      "original": 15,
+      "optimized": 14,
+      "change_pct": -6.666667
+    },
+    "cpu_time_s": {
+      "original": 0.087494,
+      "optimized": 0.088504,
+      "change_pct": 1.154365
+    },
+    "peak_memory_mb": {
+      "original": 32.36,
+      "optimized": 27.31,
+      "change_pct": -15.605686
+    }
+  },
+  {
+    "case": "axi_case/axi_to_apb_top",
+    "lut4": {
+      "original": 3298,
+      "optimized": 3017,
+      "change_pct": -8.520315
+    },
+    "cpu_time_s": {
+      "original": 1.950158,
+      "optimized": 2.112622,
+      "change_pct": 8.330812
+    },
+    "peak_memory_mb": {
+      "original": 98.88,
+      "optimized": 94.94,
+      "change_pct": -3.984628
+    }
+  },
+  {
+    "case": "axi_case/axi_to_mem_banked_top",
+    "lut4": {
+      "original": 3418,
+      "optimized": 3154,
+      "change_pct": -7.723815
+    },
+    "cpu_time_s": {
+      "original": 2.470683,
+      "optimized": 2.603795,
+      "change_pct": 5.38766
+    },
+    "peak_memory_mb": {
+      "original": 105.55,
+      "optimized": 99.82,
+      "change_pct": -5.428707
+    }
+  },
+  {
+    "case": "axi_case/axi_to_mem_interleaved_top",
+    "lut4": {
+      "original": 3208,
+      "optimized": 3021,
+      "change_pct": -5.829177
+    },
+    "cpu_time_s": {
+      "original": 1.96469,
+      "optimized": 2.048545,
+      "change_pct": 4.268103
+    },
+    "peak_memory_mb": {
+      "original": 97.77,
+      "optimized": 93.02,
+      "change_pct": -4.858341
+    }
+  },
+  {
+    "case": "axi_case/axi_xp_top",
+    "lut4": {
+      "original": 4067,
+      "optimized": 3671,
+      "change_pct": -9.736907
+    },
+    "cpu_time_s": {
+      "original": 3.355693,
+      "optimized": 3.532652,
+      "change_pct": 5.273397
+    },
+    "peak_memory_mb": {
+      "original": 129.28,
+      "optimized": 125.23,
+      "change_pct": -3.132735
+    }
+  },
+  {
+    "case": "axi_case/axi_zero_mem_top",
+    "lut4": {
+      "original": 485,
+      "optimized": 470,
+      "change_pct": -3.092784
+    },
+    "cpu_time_s": {
+      "original": 0.492926,
+      "optimized": 0.50971,
+      "change_pct": 3.404974
+    },
+    "peak_memory_mb": {
+      "original": 51.03,
+      "optimized": 46.33,
+      "change_pct": -9.210268
+    }
+  },
+  {
+    "case": "official_case/test1",
+    "lut4": {
+      "original": 288,
+      "optimized": 288,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.135428,
+      "optimized": 0.140478,
+      "change_pct": 3.728919
+    },
+    "peak_memory_mb": {
+      "original": 33.33,
+      "optimized": 28.65,
+      "change_pct": -14.041404
+    }
+  },
+  {
+    "case": "official_case/test2",
+    "lut4": {
+      "original": 25,
+      "optimized": 15,
+      "change_pct": -40.0
+    },
+    "cpu_time_s": {
+      "original": 0.044568,
+      "optimized": 0.044913,
+      "change_pct": 0.774098
+    },
+    "peak_memory_mb": {
+      "original": 28.66,
+      "optimized": 23.19,
+      "change_pct": -19.085834
+    }
+  },
+  {
+    "case": "official_case/test3",
+    "lut4": {
+      "original": 13,
+      "optimized": 11,
+      "change_pct": -15.384615
+    },
+    "cpu_time_s": {
+      "original": 0.049582,
+      "optimized": 0.050119,
+      "change_pct": 1.083054
+    },
+    "peak_memory_mb": {
+      "original": 29.18,
+      "optimized": 23.81,
+      "change_pct": -18.403016
+    }
+  },
+  {
+    "case": "official_case/test4",
+    "lut4": {
+      "original": 36,
+      "optimized": 36,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.060123,
+      "optimized": 0.059473,
+      "change_pct": -1.081117
+    },
+    "peak_memory_mb": {
+      "original": 29.11,
+      "optimized": 24.13,
+      "change_pct": -17.107523
+    }
+  },
+  {
+    "case": "official_case/test5",
+    "lut4": {
+      "original": 426,
+      "optimized": 364,
+      "change_pct": -14.553991
+    },
+    "cpu_time_s": {
+      "original": 0.171463,
+      "optimized": 0.178113,
+      "change_pct": 3.878388
+    },
+    "peak_memory_mb": {
+      "original": 34.55,
+      "optimized": 28.51,
+      "change_pct": -17.48191
+    }
+  },
+  {
+    "case": "official_case/test6",
+    "lut4": {
+      "original": 450,
+      "optimized": 392,
+      "change_pct": -12.888889
+    },
+    "cpu_time_s": {
+      "original": 0.203611,
+      "optimized": 0.224362,
+      "change_pct": 10.191493
+    },
+    "peak_memory_mb": {
+      "original": 35.88,
+      "optimized": 30.82,
+      "change_pct": -14.102564
+    }
+  },
+  {
+    "case": "official_case/test7",
+    "lut4": {
+      "original": 408,
+      "optimized": 355,
+      "change_pct": -12.990196
+    },
+    "cpu_time_s": {
+      "original": 0.184652,
+      "optimized": 0.197706,
+      "change_pct": 7.069515
+    },
+    "peak_memory_mb": {
+      "original": 33.55,
+      "optimized": 28.92,
+      "change_pct": -13.800298
+    }
+  },
+  {
+    "case": "official_case/test8",
+    "lut4": {
+      "original": 368,
+      "optimized": 307,
+      "change_pct": -16.576087
+    },
+    "cpu_time_s": {
+      "original": 0.160469,
+      "optimized": 0.163522,
+      "change_pct": 1.902548
+    },
+    "peak_memory_mb": {
+      "original": 33.17,
+      "optimized": 27.68,
+      "change_pct": -16.5511
+    }
+  },
+  {
+    "case": "official_case/test9",
+    "lut4": {
+      "original": 413,
+      "optimized": 358,
+      "change_pct": -13.317191
+    },
+    "cpu_time_s": {
+      "original": 0.171458,
+      "optimized": 0.174134,
+      "change_pct": 1.560732
+    },
+    "peak_memory_mb": {
+      "original": 33.85,
+      "optimized": 27.8,
+      "change_pct": -17.872969
+    }
+  },
+  {
+    "case": "opencores_case/ac97_top",
+    "lut4": {
+      "original": 2413,
+      "optimized": 2029,
+      "change_pct": -15.9138
+    },
+    "cpu_time_s": {
+      "original": 1.568157,
+      "optimized": 1.649578,
+      "change_pct": 5.192146
+    },
+    "peak_memory_mb": {
+      "original": 76.87,
+      "optimized": 73.23,
+      "change_pct": -4.735267
+    }
+  },
+  {
+    "case": "opencores_case/aes",
+    "lut4": {
+      "original": 2186,
+      "optimized": 2125,
+      "change_pct": -2.790485
+    },
+    "cpu_time_s": {
+      "original": 1.097846,
+      "optimized": 1.145748,
+      "change_pct": 4.363271
+    },
+    "peak_memory_mb": {
+      "original": 71.09,
+      "optimized": 68.48,
+      "change_pct": -3.671402
+    }
+  },
+  {
+    "case": "opencores_case/des",
+    "lut4": {
+      "original": 896,
+      "optimized": 880,
+      "change_pct": -1.785714
+    },
+    "cpu_time_s": {
+      "original": 0.401033,
+      "optimized": 0.442312,
+      "change_pct": 10.293168
+    },
+    "peak_memory_mb": {
+      "original": 43.75,
+      "optimized": 37.59,
+      "change_pct": -14.08
+    }
+  },
+  {
+    "case": "opencores_case/i2c_master_top",
+    "lut4": {
+      "original": 279,
+      "optimized": 273,
+      "change_pct": -2.150538
+    },
+    "cpu_time_s": {
+      "original": 0.207064,
+      "optimized": 0.211452,
+      "change_pct": 2.119152
+    },
+    "peak_memory_mb": {
+      "original": 34.54,
+      "optimized": 29.49,
+      "change_pct": -14.62073
+    }
+  },
+  {
+    "case": "opencores_case/pci_bridge32",
+    "lut4": {
+      "original": 2342,
+      "optimized": 2061,
+      "change_pct": -11.998292
+    },
+    "cpu_time_s": {
+      "original": 2.123395,
+      "optimized": 2.260243,
+      "change_pct": 6.444774
+    },
+    "peak_memory_mb": {
+      "original": 81.3,
+      "optimized": 75.79,
+      "change_pct": -6.777368
+    }
+  },
+  {
+    "case": "opencores_case/pcm_slv_top",
+    "lut4": {
+      "original": 94,
+      "optimized": 92,
+      "change_pct": -2.12766
+    },
+    "cpu_time_s": {
+      "original": 0.081093,
+      "optimized": 0.081506,
+      "change_pct": 0.509292
+    },
+    "peak_memory_mb": {
+      "original": 30.07,
+      "optimized": 25.25,
+      "change_pct": -16.029265
+    }
+  },
+  {
+    "case": "opencores_case/sasc_top",
+    "lut4": {
+      "original": 116,
+      "optimized": 114,
+      "change_pct": -1.724138
+    },
+    "cpu_time_s": {
+      "original": 0.106523,
+      "optimized": 0.108451,
+      "change_pct": 1.809938
+    },
+    "peak_memory_mb": {
+      "original": 31.32,
+      "optimized": 26.55,
+      "change_pct": -15.229885
+    }
+  },
+  {
+    "case": "opencores_case/simple_spi_top",
+    "lut4": {
+      "original": 185,
+      "optimized": 176,
+      "change_pct": -4.864865
+    },
+    "cpu_time_s": {
+      "original": 0.148397,
+      "optimized": 0.149313,
+      "change_pct": 0.617263
+    },
+    "peak_memory_mb": {
+      "original": 33.64,
+      "optimized": 27.94,
+      "change_pct": -16.944114
+    }
+  },
+  {
+    "case": "opencores_case/spi_top",
+    "lut4": {
+      "original": 1041,
+      "optimized": 920,
+      "change_pct": -11.623439
+    },
+    "cpu_time_s": {
+      "original": 0.460952,
+      "optimized": 0.49598,
+      "change_pct": 7.599056
+    },
+    "peak_memory_mb": {
+      "original": 43.45,
+      "optimized": 38.83,
+      "change_pct": -10.632911
+    }
+  },
+  {
+    "case": "opencores_case/tv80s",
+    "lut4": {
+      "original": 2998,
+      "optimized": 2650,
+      "change_pct": -11.607738
+    },
+    "cpu_time_s": {
+      "original": 3.997363,
+      "optimized": 4.251282,
+      "change_pct": 6.352163
+    },
+    "peak_memory_mb": {
+      "original": 219.36,
+      "optimized": 212.13,
+      "change_pct": -3.295952
+    }
+  },
+  {
+    "case": "opencores_case/usb_phy",
+    "lut4": {
+      "original": 143,
+      "optimized": 141,
+      "change_pct": -1.398601
+    },
+    "cpu_time_s": {
+      "original": 0.14143,
+      "optimized": 0.143501,
+      "change_pct": 1.464329
+    },
+    "peak_memory_mb": {
+      "original": 32.12,
+      "optimized": 26.68,
+      "change_pct": -16.936488
+    }
+  },
+  {
+    "case": "opencores_case/usbf_top",
+    "lut4": {
+      "original": 4031,
+      "optimized": 3826,
+      "change_pct": -5.085587
+    },
+    "cpu_time_s": {
+      "original": 2.367614,
+      "optimized": 2.635291,
+      "change_pct": 11.30577
+    },
+    "peak_memory_mb": {
+      "original": 108.68,
+      "optimized": 104.41,
+      "change_pct": -3.928966
+    }
+  },
+  {
+    "case": "opencores_case/vga_enh_top",
+    "lut4": {
+      "original": 1500,
+      "optimized": 1387,
+      "change_pct": -7.533333
+    },
+    "cpu_time_s": {
+      "original": 0.936071,
+      "optimized": 0.932437,
+      "change_pct": -0.388218
+    },
+    "peak_memory_mb": {
+      "original": 57.41,
+      "optimized": 52.57,
+      "change_pct": -8.430587
+    }
+  },
+  {
+    "case": "opencores_case/wb_dma_top",
+    "lut4": {
+      "original": 894,
+      "optimized": 883,
+      "change_pct": -1.230425
+    },
+    "cpu_time_s": {
+      "original": 4.313503,
+      "optimized": 4.369078,
+      "change_pct": 1.288396
+    },
+    "peak_memory_mb": {
+      "original": 797.92,
+      "optimized": 790.57,
+      "change_pct": -0.921145
+    }
+  }
+]

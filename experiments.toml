@@ -4,11 +4,11 @@ optimized = "yosys-optimized/build/yosys"
 build_optimized = true
 
 [benchmark]
-cases = ["testcase"]
+cases = ["testcase/official_case"]
 warmup_rounds = 2
 formal_rounds = 6
-timing = "rusage"
-env_control = true
+timing = "yosys_log"
+env_control = false
 jobs = 1
 
 [environment]

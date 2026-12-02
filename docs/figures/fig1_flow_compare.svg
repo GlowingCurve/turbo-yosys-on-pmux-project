@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236" version="1.1">
+  <rect x="0" y="0" width="800" height="236" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0" />
+  <rect x="0" y="78" width="124" height="80" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+  <text x="38" y="99.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">粗粒度</text>
+  <text x="20.119141" y="115.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">RTLIL 网表</text>
+  <text x="27.224609" y="131.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">($pmux /</text>
+  <text x="24.350586" y="147.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">算术/DFF)</text>
+  <rect x="156" y="0" width="644" height="104" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6 4" />
+  <text x="172" y="25.48" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="14" font-weight="bold">原版 synth_intel 流程</text>
+  <rect x="172" y="42" width="119.333333" height="54" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+  <text x="200.932291" y="66.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">基础 opt</text>
+  <text x="215.666666" y="82.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">清理</text>
+  <rect x="305.333333" y="42" width="119.333333" height="54" rx="4" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6 4" />
+  <text x="349" y="58.12" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">过早</text>
+  <text x="330.961914" y="74.12" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">techmap</text>
+  <text x="349" y="90.12" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">展开</text>
+  <rect x="438.666667" y="42" width="119.333333" height="54" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+  <text x="462.02181" y="66.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">后端 abc9</text>
+  <text x="482.333334" y="82.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">映射</text>
+  <rect x="572" y="42" width="212" height="54" rx="4" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6 4" />
+  <text x="603.132812" y="59.48" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">axi_dw_upsizer 实测：</text>
+  <text x="635.719727" y="73.48" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">35111 与门 →</text>
+  <text x="618.860352" y="87.48" fill="#991B1B" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">5030 LUT4 (8.53s)</text>
+  <polyline points="291.333333,69 305.333333,69" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="305.333333,69 299.433333,71.115 299.433333,66.885" fill="#334155" />
+  <polyline points="424.666667,69 438.666667,69" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="438.666667,69 432.766667,71.115 432.766667,66.885" fill="#334155" />
+  <polyline points="558,69 572,69" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="572,69 566.1,71.115 566.1,66.885" fill="#334155" />
+  <rect x="156" y="132" width="644" height="104" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" />
+  <text x="172" y="157.48" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="14" font-weight="bold">本文优化流程</text>
+  <rect x="172" y="174" width="119.333333" height="54" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" />
+  <text x="206.379557" y="190.12" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">coarse</text>
+  <text x="188.795573" y="206.12" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">阶段 PMUX</text>
+  <text x="215.666666" y="222.12" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">优化</text>
+  <rect x="305.333333" y="174" width="119.333333" height="54" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+  <text x="330.961914" y="198.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">techmap</text>
+  <text x="333" y="214.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">门级展开</text>
+  <rect x="438.666667" y="174" width="119.333333" height="54" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+  <text x="462.02181" y="198.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">定制 abc9</text>
+  <text x="482.333334" y="214.12" fill="#0F172A" font-family="Noto Serif CJK SC" font-size="16" font-weight="normal">映射</text>
+  <rect x="572" y="174" width="212" height="54" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" />
+  <text x="603.132812" y="191.48" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">axi_dw_upsizer 实测：</text>
+  <text x="635.110352" y="205.48" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">21153 与门 →</text>
+  <text x="618.860352" y="219.48" fill="#1E3A8A" font-family="Noto Serif CJK SC" font-size="14" font-weight="normal">3281 LUT4 (5.64s)</text>
+  <polyline points="291.333333,201 305.333333,201" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="305.333333,201 299.433333,203.115 299.433333,198.885" fill="#334155" />
+  <polyline points="424.666667,201 438.666667,201" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="438.666667,201 432.766667,203.115 432.766667,198.885" fill="#334155" />
+  <polyline points="558,201 572,201" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="572,201 566.1,203.115 566.1,198.885" fill="#334155" />
+  <polyline points="124,118 140,118" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polyline points="140,118 140,69 172,69" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="172,69 166.1,71.115 166.1,66.885" fill="#334155" />
+  <polyline points="140,118 140,201 172,201" stroke-linejoin="miter" fill="none" stroke="#334155" stroke-width="1.3" />
+  <polygon points="172,201 166.1,203.115 166.1,198.885" fill="#334155" />
+  <ellipse cx="140" cy="118" rx="2.5" ry="2.5" fill="#1E293B" stroke="none" stroke-width="0" />
+</svg>

@@ -1,0 +1,1406 @@
+[
+  {
+    "case": "avr_case/am2901",
+    "lut4": {
+      "original": 242,
+      "optimized": 223,
+      "change_pct": -7.85124
+    },
+    "cpu_time_s": {
+      "original": 0.1273345,
+      "optimized": 0.13475766666666666,
+      "change_pct": 5.829659
+    },
+    "peak_memory_mb": {
+      "original": 32.56666666666666,
+      "optimized": 28.743333333333332,
+      "change_pct": -11.74002
+    }
+  },
+  {
+    "case": "avr_case/am2910",
+    "lut4": {
+      "original": 175,
+      "optimized": 176,
+      "change_pct": 0.571429
+    },
+    "cpu_time_s": {
+      "original": 0.125233,
+      "optimized": 0.12856333333333334,
+      "change_pct": 2.65931
+    },
+    "peak_memory_mb": {
+      "original": 32.225,
+      "optimized": 28.351666666666667,
+      "change_pct": -12.019653
+    }
+  },
+  {
+    "case": "avr_case/b02",
+    "lut4": {
+      "original": 5,
+      "optimized": 5,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.04834733333333333,
+      "optimized": 0.04534816666666666,
+      "change_pct": -6.203376
+    },
+    "peak_memory_mb": {
+      "original": 28.705000000000002,
+      "optimized": 24.61,
+      "change_pct": -14.265807
+    }
+  },
+  {
+    "case": "avr_case/b03",
+    "lut4": {
+      "original": 30,
+      "optimized": 29,
+      "change_pct": -3.333333
+    },
+    "cpu_time_s": {
+      "original": 0.06640633333333333,
+      "optimized": 0.0626615,
+      "change_pct": -5.639271
+    },
+    "peak_memory_mb": {
+      "original": 29.136666666666667,
+      "optimized": 25.21,
+      "change_pct": -13.476719
+    }
+  },
+  {
+    "case": "avr_case/b05",
+    "lut4": {
+      "original": 195,
+      "optimized": 176,
+      "change_pct": -9.74359
+    },
+    "cpu_time_s": {
+      "original": 0.3755443333333333,
+      "optimized": 0.3541686666666667,
+      "change_pct": -5.691916
+    },
+    "peak_memory_mb": {
+      "original": 50.52666666666667,
+      "optimized": 45.85333333333333,
+      "change_pct": -9.249241
+    }
+  },
+  {
+    "case": "avr_case/b12",
+    "lut4": {
+      "original": 331,
+      "optimized": 312,
+      "change_pct": -5.740181
+    },
+    "cpu_time_s": {
+      "original": 0.271642,
+      "optimized": 0.273426,
+      "change_pct": 0.656747
+    },
+    "peak_memory_mb": {
+      "original": 36.675,
+      "optimized": 33.458333333333336,
+      "change_pct": -8.770734
+    }
+  },
+  {
+    "case": "avr_case/bcu",
+    "lut4": {
+      "original": 74,
+      "optimized": 72,
+      "change_pct": -2.702703
+    },
+    "cpu_time_s": {
+      "original": 0.09739733333333332,
+      "optimized": 0.08991116666666667,
+      "change_pct": -7.686213
+    },
+    "peak_memory_mb": {
+      "original": 31.63,
+      "optimized": 27.748333333333335,
+      "change_pct": -12.272105
+    }
+  },
+  {
+    "case": "avr_case/branch_predictor",
+    "lut4": {
+      "original": 69,
+      "optimized": 70,
+      "change_pct": 1.449275
+    },
+    "cpu_time_s": {
+      "original": 0.099151,
+      "optimized": 0.09935183333333333,
+      "change_pct": 0.202553
+    },
+    "peak_memory_mb": {
+      "original": 30.118333333333332,
+      "optimized": 26.518333333333334,
+      "change_pct": -11.952853
+    }
+  },
+  {
+    "case": "avr_case/buffer_alloc",
+    "lut4": {
+      "original": 88,
+      "optimized": 91,
+      "change_pct": 3.409091
+    },
+    "cpu_time_s": {
+      "original": 0.08755066666666667,
+      "optimized": 0.08913133333333333,
+      "change_pct": 1.805431
+    },
+    "peak_memory_mb": {
+      "original": 29.89,
+      "optimized": 26.435,
+      "change_pct": -11.55905
+    }
+  },
+  {
+    "case": "avr_case/cell",
+    "lut4": {
+      "original": 13,
+      "optimized": 12,
+      "change_pct": -7.692308
+    },
+    "cpu_time_s": {
+      "original": 0.0502155,
+      "optimized": 0.04765983333333334,
+      "change_pct": -5.089398
+    },
+    "peak_memory_mb": {
+      "original": 28.77166666666667,
+      "optimized": 24.586666666666666,
+      "change_pct": -14.54556
+    }
+  },
+  {
+    "case": "avr_case/character_transform",
+    "lut4": {
+      "original": 32,
+      "optimized": 30,
+      "change_pct": -6.25
+    },
+    "cpu_time_s": {
+      "original": 0.06396416666666667,
+      "optimized": 0.0589495,
+      "change_pct": -7.839806
+    },
+    "peak_memory_mb": {
+      "original": 29.068333333333335,
+      "optimized": 25.06,
+      "change_pct": -13.789347
+    }
+  },
+  {
+    "case": "avr_case/controller",
+    "lut4": {
+      "original": 8,
+      "optimized": 8,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.04793883333333333,
+      "optimized": 0.045982,
+      "change_pct": -4.081938
+    },
+    "peak_memory_mb": {
+      "original": 28.731666666666666,
+      "optimized": 24.808333333333334,
+      "change_pct": -13.655084
+    }
+  },
+  {
+    "case": "avr_case/crc",
+    "lut4": {
+      "original": 92,
+      "optimized": 91,
+      "change_pct": -1.086957
+    },
+    "cpu_time_s": {
+      "original": 0.08065816666666667,
+      "optimized": 0.07743016666666667,
+      "change_pct": -4.002075
+    },
+    "peak_memory_mb": {
+      "original": 29.645,
+      "optimized": 25.618333333333332,
+      "change_pct": -13.582954
+    }
+  },
+  {
+    "case": "avr_case/daio",
+    "lut4": {
+      "original": 127,
+      "optimized": 123,
+      "change_pct": -3.149606
+    },
+    "cpu_time_s": {
+      "original": 0.124584,
+      "optimized": 0.11777933333333333,
+      "change_pct": -5.461911
+    },
+    "peak_memory_mb": {
+      "original": 31.176666666666666,
+      "optimized": 27.1,
+      "change_pct": -13.076018
+    }
+  },
+  {
+    "case": "avr_case/fru",
+    "lut4": {
+      "original": 210,
+      "optimized": 168,
+      "change_pct": -20.0
+    },
+    "cpu_time_s": {
+      "original": 0.124506,
+      "optimized": 0.117816,
+      "change_pct": -5.373235
+    },
+    "peak_memory_mb": {
+      "original": 31.97,
+      "optimized": 27.688333333333333,
+      "change_pct": -13.392764
+    }
+  },
+  {
+    "case": "avr_case/heap",
+    "lut4": {
+      "original": 154,
+      "optimized": 145,
+      "change_pct": -5.844156
+    },
+    "cpu_time_s": {
+      "original": 0.15147666666666665,
+      "optimized": 0.139361,
+      "change_pct": -7.998372
+    },
+    "peak_memory_mb": {
+      "original": 31.636666666666667,
+      "optimized": 27.468333333333334,
+      "change_pct": -13.17564
+    }
+  },
+  {
+    "case": "avr_case/huffmanDec",
+    "lut4": {
+      "original": 90,
+      "optimized": 83,
+      "change_pct": -7.777778
+    },
+    "cpu_time_s": {
+      "original": 0.09688666666666668,
+      "optimized": 0.09190633333333333,
+      "change_pct": -5.14037
+    },
+    "peak_memory_mb": {
+      "original": 29.64666666666667,
+      "optimized": 25.435,
+      "change_pct": -14.206206
+    }
+  },
+  {
+    "case": "avr_case/huffmanEnc",
+    "lut4": {
+      "original": 81,
+      "optimized": 57,
+      "change_pct": -29.62963
+    },
+    "cpu_time_s": {
+      "original": 0.10104066666666667,
+      "optimized": 0.0961475,
+      "change_pct": -4.84277
+    },
+    "peak_memory_mb": {
+      "original": 29.941666666666666,
+      "optimized": 25.936666666666667,
+      "change_pct": -13.376009
+    }
+  },
+  {
+    "case": "avr_case/icctl",
+    "lut4": {
+      "original": 503,
+      "optimized": 410,
+      "change_pct": -18.489066
+    },
+    "cpu_time_s": {
+      "original": 0.2865818333333333,
+      "optimized": 0.26122283333333335,
+      "change_pct": -8.848781
+    },
+    "peak_memory_mb": {
+      "original": 37.225,
+      "optimized": 31.15833333333333,
+      "change_pct": -16.297291
+    }
+  },
+  {
+    "case": "avr_case/instruction_buffer",
+    "lut4": {
+      "original": 40,
+      "optimized": 33,
+      "change_pct": -17.5
+    },
+    "cpu_time_s": {
+      "original": 0.059108666666666664,
+      "optimized": 0.0535365,
+      "change_pct": -9.426988
+    },
+    "peak_memory_mb": {
+      "original": 29.048333333333332,
+      "optimized": 24.68,
+      "change_pct": -15.038155
+    }
+  },
+  {
+    "case": "avr_case/miim",
+    "lut4": {
+      "original": 131,
+      "optimized": 123,
+      "change_pct": -6.10687
+    },
+    "cpu_time_s": {
+      "original": 0.13591816666666665,
+      "optimized": 0.122817,
+      "change_pct": -9.639011
+    },
+    "peak_memory_mb": {
+      "original": 31.426666666666666,
+      "optimized": 26.921666666666667,
+      "change_pct": -14.33496
+    }
+  },
+  {
+    "case": "avr_case/parse_pack_header",
+    "lut4": {
+      "original": 12,
+      "optimized": 12,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.06426483333333334,
+      "optimized": 0.06134233333333334,
+      "change_pct": -4.547588
+    },
+    "peak_memory_mb": {
+      "original": 29.643333333333334,
+      "optimized": 25.846666666666668,
+      "change_pct": -12.807826
+    }
+  },
+  {
+    "case": "avr_case/parse_system_header",
+    "lut4": {
+      "original": 26,
+      "optimized": 25,
+      "change_pct": -3.846154
+    },
+    "cpu_time_s": {
+      "original": 0.08494316666666667,
+      "optimized": 0.08121066666666667,
+      "change_pct": -4.394114
+    },
+    "peak_memory_mb": {
+      "original": 29.866666666666667,
+      "optimized": 25.97,
+      "change_pct": -13.046875
+    }
+  },
+  {
+    "case": "avr_case/pcache",
+    "lut4": {
+      "original": 55,
+      "optimized": 44,
+      "change_pct": -20.0
+    },
+    "cpu_time_s": {
+      "original": 0.08986666666666668,
+      "optimized": 0.0820135,
+      "change_pct": -8.738687
+    },
+    "peak_memory_mb": {
+      "original": 30.106666666666666,
+      "optimized": 26.033333333333335,
+      "change_pct": -13.529672
+    }
+  },
+  {
+    "case": "avr_case/pi_state_machine",
+    "lut4": {
+      "original": 76,
+      "optimized": 12,
+      "change_pct": -84.210526
+    },
+    "cpu_time_s": {
+      "original": 0.09011483333333332,
+      "optimized": 0.07563766666666667,
+      "change_pct": -16.065243
+    },
+    "peak_memory_mb": {
+      "original": 30.496666666666666,
+      "optimized": 25.595,
+      "change_pct": -16.072795
+    }
+  },
+  {
+    "case": "avr_case/rbFIFO",
+    "lut4": {
+      "original": 104,
+      "optimized": 96,
+      "change_pct": -7.692308
+    },
+    "cpu_time_s": {
+      "original": 0.078916,
+      "optimized": 0.0775215,
+      "change_pct": -1.767069
+    },
+    "peak_memory_mb": {
+      "original": 30.071666666666665,
+      "optimized": 26.203333333333333,
+      "change_pct": -12.863714
+    }
+  },
+  {
+    "case": "avr_case/read_packet",
+    "lut4": {
+      "original": 164,
+      "optimized": 154,
+      "change_pct": -6.097561
+    },
+    "cpu_time_s": {
+      "original": 0.17102033333333333,
+      "optimized": 0.16713266666666665,
+      "change_pct": -2.273219
+    },
+    "peak_memory_mb": {
+      "original": 32.721666666666664,
+      "optimized": 29.013333333333332,
+      "change_pct": -11.33296
+    }
+  },
+  {
+    "case": "avr_case/rrobin",
+    "lut4": {
+      "original": 6,
+      "optimized": 6,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.044909833333333336,
+      "optimized": 0.04277466666666666,
+      "change_pct": -4.754341
+    },
+    "peak_memory_mb": {
+      "original": 28.53666666666667,
+      "optimized": 24.506666666666668,
+      "change_pct": -14.122182
+    }
+  },
+  {
+    "case": "avr_case/sdlx_control",
+    "lut4": {
+      "original": 52,
+      "optimized": 50,
+      "change_pct": -3.846154
+    },
+    "cpu_time_s": {
+      "original": 0.1113775,
+      "optimized": 0.11068133333333333,
+      "change_pct": -0.625051
+    },
+    "peak_memory_mb": {
+      "original": 31.008333333333333,
+      "optimized": 27.198333333333334,
+      "change_pct": -12.28702
+    }
+  },
+  {
+    "case": "avr_case/spinner",
+    "lut4": {
+      "original": 192,
+      "optimized": 192,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.07106583333333333,
+      "optimized": 0.07326316666666667,
+      "change_pct": 3.091969
+    },
+    "peak_memory_mb": {
+      "original": 29.583333333333332,
+      "optimized": 25.511666666666667,
+      "change_pct": -13.76338
+    }
+  },
+  {
+    "case": "avr_case/srFIFO",
+    "lut4": {
+      "original": 71,
+      "optimized": 66,
+      "change_pct": -7.042254
+    },
+    "cpu_time_s": {
+      "original": 0.07840316666666668,
+      "optimized": 0.07230383333333333,
+      "change_pct": -7.779448
+    },
+    "peak_memory_mb": {
+      "original": 29.66166666666667,
+      "optimized": 25.721666666666668,
+      "change_pct": -13.283138
+    }
+  },
+  {
+    "case": "avr_case/tic_tac_toe",
+    "lut4": {
+      "original": 35,
+      "optimized": 37,
+      "change_pct": 5.714286
+    },
+    "cpu_time_s": {
+      "original": 0.07289016666666667,
+      "optimized": 0.0726985,
+      "change_pct": -0.262953
+    },
+    "peak_memory_mb": {
+      "original": 29.308333333333334,
+      "optimized": 25.893333333333334,
+      "change_pct": -11.651976
+    }
+  },
+  {
+    "case": "avr_case/unidec",
+    "lut4": {
+      "original": 87,
+      "optimized": 78,
+      "change_pct": -10.344828
+    },
+    "cpu_time_s": {
+      "original": 0.09580383333333332,
+      "optimized": 0.09399666666666667,
+      "change_pct": -1.88632
+    },
+    "peak_memory_mb": {
+      "original": 30.435,
+      "optimized": 26.463333333333335,
+      "change_pct": -13.049669
+    }
+  },
+  {
+    "case": "avr_case/vsa16",
+    "lut4": {
+      "original": 503,
+      "optimized": 473,
+      "change_pct": -5.964215
+    },
+    "cpu_time_s": {
+      "original": 0.26207416666666666,
+      "optimized": 0.2652488333333333,
+      "change_pct": 1.211362
+    },
+    "peak_memory_mb": {
+      "original": 39.20666666666666,
+      "optimized": 34.61833333333333,
+      "change_pct": -11.702942
+    }
+  },
+  {
+    "case": "axi_case/axi_burst_splitter_top",
+    "lut4": {
+      "original": 2281,
+      "optimized": 1974,
+      "change_pct": -13.459009
+    },
+    "cpu_time_s": {
+      "original": 2.2443801666666667,
+      "optimized": 2.1359921666666666,
+      "change_pct": -4.829307
+    },
+    "peak_memory_mb": {
+      "original": 91.18666666666667,
+      "optimized": 85.94,
+      "change_pct": -5.753765
+    }
+  },
+  {
+    "case": "axi_case/axi_burst_unwrap_top",
+    "lut4": {
+      "original": 2339,
+      "optimized": 2149,
+      "change_pct": -8.12313
+    },
+    "cpu_time_s": {
+      "original": 2.361815,
+      "optimized": 2.2468265,
+      "change_pct": -4.86865
+    },
+    "peak_memory_mb": {
+      "original": 94.19,
+      "optimized": 88.58166666666666,
+      "change_pct": -5.954277
+    }
+  },
+  {
+    "case": "axi_case/axi_cdc_top",
+    "lut4": {
+      "original": 2434,
+      "optimized": 2137,
+      "change_pct": -12.202136
+    },
+    "cpu_time_s": {
+      "original": 1.0136131666666666,
+      "optimized": 0.9540355,
+      "change_pct": -5.877752
+    },
+    "peak_memory_mb": {
+      "original": 84.47833333333334,
+      "optimized": 79.875,
+      "change_pct": -5.449129
+    }
+  },
+  {
+    "case": "axi_case/axi_cut_top",
+    "lut4": {
+      "original": 321,
+      "optimized": 321,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.15889583333333335,
+      "optimized": 0.15138683333333333,
+      "change_pct": -4.725738
+    },
+    "peak_memory_mb": {
+      "original": 40.11,
+      "optimized": 35.765,
+      "change_pct": -10.83271
+    }
+  },
+  {
+    "case": "axi_case/axi_delayer_top",
+    "lut4": {
+      "original": 363,
+      "optimized": 321,
+      "change_pct": -11.570248
+    },
+    "cpu_time_s": {
+      "original": 0.23956216666666666,
+      "optimized": 0.22678766666666667,
+      "change_pct": -5.332436
+    },
+    "peak_memory_mb": {
+      "original": 37.3,
+      "optimized": 33.61833333333333,
+      "change_pct": -9.87042
+    }
+  },
+  {
+    "case": "axi_case/axi_dw_converter_top",
+    "lut4": {
+      "original": 5089,
+      "optimized": 4256,
+      "change_pct": -16.368638
+    },
+    "cpu_time_s": {
+      "original": 7.118975166666667,
+      "optimized": 6.505960166666667,
+      "change_pct": -8.611001
+    },
+    "peak_memory_mb": {
+      "original": 290.11833333333334,
+      "optimized": 236.29333333333332,
+      "change_pct": -18.552774
+    }
+  },
+  {
+    "case": "axi_case/axi_dw_upsizer_top",
+    "lut4": {
+      "original": 5030,
+      "optimized": 3281,
+      "change_pct": -34.771372
+    },
+    "cpu_time_s": {
+      "original": 8.480604166666666,
+      "optimized": 5.624406333333333,
+      "change_pct": -33.679179
+    },
+    "peak_memory_mb": {
+      "original": 333.71666666666664,
+      "optimized": 247.07333333333332,
+      "change_pct": -25.963142
+    }
+  },
+  {
+    "case": "axi_case/axi_fifo_top",
+    "lut4": {
+      "original": 2109,
+      "optimized": 1806,
+      "change_pct": -14.366999
+    },
+    "cpu_time_s": {
+      "original": 0.7166125,
+      "optimized": 0.6590241666666666,
+      "change_pct": -8.036189
+    },
+    "peak_memory_mb": {
+      "original": 68.24833333333333,
+      "optimized": 65.57,
+      "change_pct": -3.924394
+    }
+  },
+  {
+    "case": "axi_case/axi_from_mem_top",
+    "lut4": {
+      "original": 24,
+      "optimized": 24,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.089814,
+      "optimized": 0.0804245,
+      "change_pct": -10.454384
+    },
+    "peak_memory_mb": {
+      "original": 30.393333333333334,
+      "optimized": 26.391666666666666,
+      "change_pct": -13.166265
+    }
+  },
+  {
+    "case": "axi_case/axi_inval_filter_top",
+    "lut4": {
+      "original": 594,
+      "optimized": 550,
+      "change_pct": -7.407407
+    },
+    "cpu_time_s": {
+      "original": 0.35103466666666666,
+      "optimized": 0.3401608333333333,
+      "change_pct": -3.097652
+    },
+    "peak_memory_mb": {
+      "original": 40.09,
+      "optimized": 36.40166666666667,
+      "change_pct": -9.200133
+    }
+  },
+  {
+    "case": "axi_case/axi_isolate_top",
+    "lut4": {
+      "original": 633,
+      "optimized": 612,
+      "change_pct": -3.317536
+    },
+    "cpu_time_s": {
+      "original": 0.4854718333333333,
+      "optimized": 0.4414406666666667,
+      "change_pct": -9.069768
+    },
+    "peak_memory_mb": {
+      "original": 46.01,
+      "optimized": 40.11333333333334,
+      "change_pct": -12.816054
+    }
+  },
+  {
+    "case": "axi_case/axi_lfsr_top",
+    "lut4": {
+      "original": 1218,
+      "optimized": 1166,
+      "change_pct": -4.269294
+    },
+    "cpu_time_s": {
+      "original": 1.5628403333333332,
+      "optimized": 1.3702113333333332,
+      "change_pct": -12.325571
+    },
+    "peak_memory_mb": {
+      "original": 86.85666666666667,
+      "optimized": 85.295,
+      "change_pct": -1.797981
+    }
+  },
+  {
+    "case": "axi_case/axi_lite_mailbox_top",
+    "lut4": {
+      "original": 4899,
+      "optimized": 3875,
+      "change_pct": -20.902225
+    },
+    "cpu_time_s": {
+      "original": 10.508667333333333,
+      "optimized": 11.527162,
+      "change_pct": 9.691949
+    },
+    "peak_memory_mb": {
+      "original": 117.68333333333334,
+      "optimized": 105.33333333333334,
+      "change_pct": -10.494264
+    }
+  },
+  {
+    "case": "axi_case/axi_lite_regs_top",
+    "lut4": {
+      "original": 900,
+      "optimized": 889,
+      "change_pct": -1.222222
+    },
+    "cpu_time_s": {
+      "original": 1.2378481666666667,
+      "optimized": 0.8931553333333334,
+      "change_pct": -27.846132
+    },
+    "peak_memory_mb": {
+      "original": 69.90833333333333,
+      "optimized": 61.945,
+      "change_pct": -11.391107
+    }
+  },
+  {
+    "case": "axi_case/axi_serializer_top",
+    "lut4": {
+      "original": 114,
+      "optimized": 105,
+      "change_pct": -7.894737
+    },
+    "cpu_time_s": {
+      "original": 0.13705033333333333,
+      "optimized": 0.11956466666666667,
+      "change_pct": -12.758573
+    },
+    "peak_memory_mb": {
+      "original": 32.76833333333333,
+      "optimized": 28.786666666666665,
+      "change_pct": -12.150959
+    }
+  },
+  {
+    "case": "axi_case/axi_throttle_top",
+    "lut4": {
+      "original": 15,
+      "optimized": 14,
+      "change_pct": -6.666667
+    },
+    "cpu_time_s": {
+      "original": 0.0876035,
+      "optimized": 0.0806405,
+      "change_pct": -7.948313
+    },
+    "peak_memory_mb": {
+      "original": 32.016666666666666,
+      "optimized": 28.076666666666668,
+      "change_pct": -12.306091
+    }
+  },
+  {
+    "case": "axi_case/axi_to_apb_top",
+    "lut4": {
+      "original": 3298,
+      "optimized": 2971,
+      "change_pct": -9.9151
+    },
+    "cpu_time_s": {
+      "original": 1.9536805,
+      "optimized": 1.8538506666666668,
+      "change_pct": -5.109834
+    },
+    "peak_memory_mb": {
+      "original": 98.25666666666666,
+      "optimized": 94.50833333333334,
+      "change_pct": -3.814839
+    }
+  },
+  {
+    "case": "axi_case/axi_to_mem_banked_top",
+    "lut4": {
+      "original": 3418,
+      "optimized": 3150,
+      "change_pct": -7.840843
+    },
+    "cpu_time_s": {
+      "original": 2.4822751666666667,
+      "optimized": 2.5762433333333337,
+      "change_pct": 3.785566
+    },
+    "peak_memory_mb": {
+      "original": 105.35833333333333,
+      "optimized": 100.00833333333334,
+      "change_pct": -5.077909
+    }
+  },
+  {
+    "case": "axi_case/axi_to_mem_interleaved_top",
+    "lut4": {
+      "original": 3208,
+      "optimized": 2998,
+      "change_pct": -6.546135
+    },
+    "cpu_time_s": {
+      "original": 1.9735013333333333,
+      "optimized": 1.8807921666666667,
+      "change_pct": -4.6977
+    },
+    "peak_memory_mb": {
+      "original": 97.51333333333334,
+      "optimized": 93.89666666666666,
+      "change_pct": -3.708895
+    }
+  },
+  {
+    "case": "axi_case/axi_xp_top",
+    "lut4": {
+      "original": 4067,
+      "optimized": 3685,
+      "change_pct": -9.392673
+    },
+    "cpu_time_s": {
+      "original": 3.3719376666666667,
+      "optimized": 3.2239533333333337,
+      "change_pct": -4.388703
+    },
+    "peak_memory_mb": {
+      "original": 129.01,
+      "optimized": 122.84,
+      "change_pct": -4.782575
+    }
+  },
+  {
+    "case": "axi_case/axi_zero_mem_top",
+    "lut4": {
+      "original": 485,
+      "optimized": 474,
+      "change_pct": -2.268041
+    },
+    "cpu_time_s": {
+      "original": 0.4932888333333333,
+      "optimized": 0.4812608333333333,
+      "change_pct": -2.438328
+    },
+    "peak_memory_mb": {
+      "original": 50.66166666666667,
+      "optimized": 46.33,
+      "change_pct": -8.550186
+    }
+  },
+  {
+    "case": "official_case/test1",
+    "lut4": {
+      "original": 288,
+      "optimized": 201,
+      "change_pct": -30.208333
+    },
+    "cpu_time_s": {
+      "original": 0.13464383333333335,
+      "optimized": 0.10877716666666667,
+      "change_pct": -19.211178
+    },
+    "peak_memory_mb": {
+      "original": 33.415,
+      "optimized": 27.903333333333332,
+      "change_pct": -16.494588
+    }
+  },
+  {
+    "case": "official_case/test2",
+    "lut4": {
+      "original": 25,
+      "optimized": 15,
+      "change_pct": -40.0
+    },
+    "cpu_time_s": {
+      "original": 0.044615166666666664,
+      "optimized": 0.041466166666666665,
+      "change_pct": -7.058138
+    },
+    "peak_memory_mb": {
+      "original": 28.42,
+      "optimized": 24.406666666666666,
+      "change_pct": -14.121511
+    }
+  },
+  {
+    "case": "official_case/test3",
+    "lut4": {
+      "original": 13,
+      "optimized": 11,
+      "change_pct": -15.384615
+    },
+    "cpu_time_s": {
+      "original": 0.049275,
+      "optimized": 0.04588433333333333,
+      "change_pct": -6.881109
+    },
+    "peak_memory_mb": {
+      "original": 28.973333333333333,
+      "optimized": 24.60333333333333,
+      "change_pct": -15.082835
+    }
+  },
+  {
+    "case": "official_case/test4",
+    "lut4": {
+      "original": 36,
+      "optimized": 36,
+      "change_pct": 0.0
+    },
+    "cpu_time_s": {
+      "original": 0.059236333333333335,
+      "optimized": 0.05797466666666667,
+      "change_pct": -2.129886
+    },
+    "peak_memory_mb": {
+      "original": 29.043333333333333,
+      "optimized": 25.580000000000002,
+      "change_pct": -11.92471
+    }
+  },
+  {
+    "case": "official_case/test5",
+    "lut4": {
+      "original": 426,
+      "optimized": 330,
+      "change_pct": -22.535211
+    },
+    "cpu_time_s": {
+      "original": 0.171461,
+      "optimized": 0.15706416666666664,
+      "change_pct": -8.396564
+    },
+    "peak_memory_mb": {
+      "original": 34.56666666666666,
+      "optimized": 28.828333333333333,
+      "change_pct": -16.600771
+    }
+  },
+  {
+    "case": "official_case/test6",
+    "lut4": {
+      "original": 450,
+      "optimized": 332,
+      "change_pct": -26.222222
+    },
+    "cpu_time_s": {
+      "original": 0.20163583333333335,
+      "optimized": 0.16971933333333333,
+      "change_pct": -15.828784
+    },
+    "peak_memory_mb": {
+      "original": 35.66833333333333,
+      "optimized": 31.141666666666666,
+      "change_pct": -12.690996
+    }
+  },
+  {
+    "case": "official_case/test7",
+    "lut4": {
+      "original": 408,
+      "optimized": 290,
+      "change_pct": -28.921569
+    },
+    "cpu_time_s": {
+      "original": 0.1850155,
+      "optimized": 0.13071466666666667,
+      "change_pct": -29.349343
+    },
+    "peak_memory_mb": {
+      "original": 33.611666666666665,
+      "optimized": 28.705000000000002,
+      "change_pct": -14.598106
+    }
+  },
+  {
+    "case": "official_case/test8",
+    "lut4": {
+      "original": 368,
+      "optimized": 326,
+      "change_pct": -11.413043
+    },
+    "cpu_time_s": {
+      "original": 0.16048266666666666,
+      "optimized": 0.14952883333333333,
+      "change_pct": -6.825555
+    },
+    "peak_memory_mb": {
+      "original": 32.85333333333333,
+      "optimized": 28.72,
+      "change_pct": -12.581169
+    }
+  },
+  {
+    "case": "official_case/test9",
+    "lut4": {
+      "original": 413,
+      "optimized": 343,
+      "change_pct": -16.949153
+    },
+    "cpu_time_s": {
+      "original": 0.16972333333333334,
+      "optimized": 0.16231433333333334,
+      "change_pct": -4.36534
+    },
+    "peak_memory_mb": {
+      "original": 33.68833333333333,
+      "optimized": 29.551666666666666,
+      "change_pct": -12.279226
+    }
+  },
+  {
+    "case": "opencores_case/ac97_top",
+    "lut4": {
+      "original": 2413,
+      "optimized": 2040,
+      "change_pct": -15.457936
+    },
+    "cpu_time_s": {
+      "original": 1.5601968333333334,
+      "optimized": 1.4708126666666668,
+      "change_pct": -5.729031
+    },
+    "peak_memory_mb": {
+      "original": 77.09166666666667,
+      "optimized": 73.31,
+      "change_pct": -4.905416
+    }
+  },
+  {
+    "case": "opencores_case/aes",
+    "lut4": {
+      "original": 2186,
+      "optimized": 1856,
+      "change_pct": -15.096066
+    },
+    "cpu_time_s": {
+      "original": 1.0935218333333332,
+      "optimized": 1.236795,
+      "change_pct": 13.101994
+    },
+    "peak_memory_mb": {
+      "original": 71.26166666666667,
+      "optimized": 67.145,
+      "change_pct": -5.776832
+    }
+  },
+  {
+    "case": "opencores_case/des",
+    "lut4": {
+      "original": 896,
+      "optimized": 859,
+      "change_pct": -4.129464
+    },
+    "cpu_time_s": {
+      "original": 0.40008083333333333,
+      "optimized": 0.3849655,
+      "change_pct": -3.77807
+    },
+    "peak_memory_mb": {
+      "original": 43.31166666666667,
+      "optimized": 37.985,
+      "change_pct": -12.298457
+    }
+  },
+  {
+    "case": "opencores_case/i2c_master_top",
+    "lut4": {
+      "original": 279,
+      "optimized": 263,
+      "change_pct": -5.734767
+    },
+    "cpu_time_s": {
+      "original": 0.205541,
+      "optimized": 0.188679,
+      "change_pct": -8.203716
+    },
+    "peak_memory_mb": {
+      "original": 34.07,
+      "optimized": 29.90833333333333,
+      "change_pct": -12.215047
+    }
+  },
+  {
+    "case": "opencores_case/pci_bridge32",
+    "lut4": {
+      "original": 2342,
+      "optimized": 1875,
+      "change_pct": -19.940222
+    },
+    "cpu_time_s": {
+      "original": 2.1086566666666666,
+      "optimized": 2.0113155,
+      "change_pct": -4.616264
+    },
+    "peak_memory_mb": {
+      "original": 81.22833333333332,
+      "optimized": 72.235,
+      "change_pct": -11.07167
+    }
+  },
+  {
+    "case": "opencores_case/pcm_slv_top",
+    "lut4": {
+      "original": 94,
+      "optimized": 92,
+      "change_pct": -2.12766
+    },
+    "cpu_time_s": {
+      "original": 0.08005966666666667,
+      "optimized": 0.07702266666666667,
+      "change_pct": -3.793421
+    },
+    "peak_memory_mb": {
+      "original": 30.156666666666666,
+      "optimized": 26.22833333333333,
+      "change_pct": -13.026418
+    }
+  },
+  {
+    "case": "opencores_case/sasc_top",
+    "lut4": {
+      "original": 116,
+      "optimized": 114,
+      "change_pct": -1.724138
+    },
+    "cpu_time_s": {
+      "original": 0.10562033333333333,
+      "optimized": 0.10702983333333332,
+      "change_pct": 1.334497
+    },
+    "peak_memory_mb": {
+      "original": 31.473333333333333,
+      "optimized": 28.105,
+      "change_pct": -10.702182
+    }
+  },
+  {
+    "case": "opencores_case/simple_spi_top",
+    "lut4": {
+      "original": 185,
+      "optimized": 173,
+      "change_pct": -6.486486
+    },
+    "cpu_time_s": {
+      "original": 0.147094,
+      "optimized": 0.14729266666666666,
+      "change_pct": 0.135061
+    },
+    "peak_memory_mb": {
+      "original": 33.29,
+      "optimized": 29.446666666666665,
+      "change_pct": -11.545009
+    }
+  },
+  {
+    "case": "opencores_case/spi_top",
+    "lut4": {
+      "original": 1041,
+      "optimized": 920,
+      "change_pct": -11.623439
+    },
+    "cpu_time_s": {
+      "original": 0.460456,
+      "optimized": 0.456754,
+      "change_pct": -0.803986
+    },
+    "peak_memory_mb": {
+      "original": 43.598333333333336,
+      "optimized": 40.64333333333333,
+      "change_pct": -6.777782
+    }
+  },
+  {
+    "case": "opencores_case/tv80s",
+    "lut4": {
+      "original": 2998,
+      "optimized": 2581,
+      "change_pct": -13.909273
+    },
+    "cpu_time_s": {
+      "original": 3.9753845,
+      "optimized": 4.063242,
+      "change_pct": 2.210038
+    },
+    "peak_memory_mb": {
+      "original": 219.195,
+      "optimized": 212.86666666666667,
+      "change_pct": -2.887079
+    }
+  },
+  {
+    "case": "opencores_case/usb_phy",
+    "lut4": {
+      "original": 143,
+      "optimized": 140,
+      "change_pct": -2.097902
+    },
+    "cpu_time_s": {
+      "original": 0.14153383333333333,
+      "optimized": 0.132103,
+      "change_pct": -6.663307
+    },
+    "peak_memory_mb": {
+      "original": 31.628333333333334,
+      "optimized": 27.991666666666667,
+      "change_pct": -11.498129
+    }
+  },
+  {
+    "case": "opencores_case/usbf_top",
+    "lut4": {
+      "original": 4031,
+      "optimized": 3827,
+      "change_pct": -5.060779
+    },
+    "cpu_time_s": {
+      "original": 2.3739211666666664,
+      "optimized": 2.4208995,
+      "change_pct": 1.978934
+    },
+    "peak_memory_mb": {
+      "original": 108.37833333333333,
+      "optimized": 105.71166666666667,
+      "change_pct": -2.460516
+    }
+  },
+  {
+    "case": "opencores_case/vga_enh_top",
+    "lut4": {
+      "original": 1500,
+      "optimized": 1394,
+      "change_pct": -7.066667
+    },
+    "cpu_time_s": {
+      "original": 0.9334598333333334,
+      "optimized": 0.8553643333333334,
+      "change_pct": -8.366241
+    },
+    "peak_memory_mb": {
+      "original": 57.071666666666665,
+      "optimized": 54.55,
+      "change_pct": -4.418421
+    }
+  },
+  {
+    "case": "opencores_case/wb_dma_top",
+    "lut4": {
+      "original": 894,
+      "optimized": 879,
+      "change_pct": -1.677852
+    },
+    "cpu_time_s": {
+      "original": 4.325284833333333,
+      "optimized": 4.218245833333333,
+      "change_pct": -2.474727
+    },
+    "peak_memory_mb": {
+      "original": 797.8316666666667,
+      "optimized": 791.455,
+      "change_pct": -0.79925
+    }
+  }
+]
